@@ -27,7 +27,7 @@ export function createApp(options: CreateAppOptions = {}) {
   return app;
 }
 
-if (process.argv[1] && import.meta.url.endsWith(process.argv[1].replace(/\\/g, "/"))) {
+if (process.argv[1] && import.meta.url?.endsWith(process.argv[1].replace(/\\/g, "/"))) {
   const port = Number(process.env.PORT ?? 3001);
   createApp().listen(port, () => {
     console.log(`Server listening on port ${port}`);

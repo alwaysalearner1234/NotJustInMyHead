@@ -3,6 +3,6 @@
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
   "functions": {
-    "api/summary.ts": { "maxDuration": 60 }
+    "api/summary.ts": { "maxDuration": 60, "includeFiles": "server/bundle/**" }
   }
 }

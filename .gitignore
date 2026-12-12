@@ -6,3 +6,4 @@ dist/
 !.env.example
 
 dist-types
+server/bundle/

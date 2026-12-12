@@ -6,7 +6,8 @@
   "scripts": {
     "dev:server": "npm run dev -w server",
     "dev:web": "npm run dev -w web",
-    "build": "npm run build -w web",
+    "build:api": "node scripts/build-api.mjs",
+    "build": "npm run build:api && npm run build -w web",
     "typecheck": "tsc -b",
     "test": "vitest run"
   },
@@ -14,6 +15,7 @@
     "@testing-library/jest-dom": "^6.6.3",
     "@testing-library/react": "^16.1.0",
     "@types/jest-axe": "^3.5.9",
+    "esbuild": "^0.28.2",
     "fast-check": "^3.23.1",
     "jest-axe": "^9.0.0",
     "jsdom": "^25.0.1",
