@@ -1,0 +1,33 @@
+/* Text colors used app-wide are all >= 4.5:1 on their backgrounds. */
+body {
+  color: #2b1b2e; /* on #fff: ~15:1 */
+  background: #fff;
+}
+
+.disclaimer {
+  color: #4a2c4f;
+}
+
+::placeholder {
+  color: #6b5b6e; /* on #fffafd: ~6:1 */
+  opacity: 1;
+}
+
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid #4a2c4f;
+  outline-offset: 2px;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
